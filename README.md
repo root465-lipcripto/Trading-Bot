@@ -83,8 +83,7 @@ Finance — funciona con cualquier ticker que exista ahi.
   de la vela y en donde cerro el precio dentro de su rango. Es una heuristica
   razonable, no un footprint de verdad. Si necesitas footprint real, hace
   falta contratar datos de un proveedor especializado (Bookmap, Sierra Chart
-  + feed de nivel 2, etc.) — puedo ayudarte a integrar eso despues si
-  consigues el feed.
+  + feed de nivel 2, etc.).
 - El analisis de ICT/SMC (estructura, FVG, Order Blocks, barridas de
   liquidez) es una **implementacion algoritmica de conceptos discrecionales**.
   Los traders profesionales de ICT/SMC usan bastante criterio humano y
